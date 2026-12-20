@@ -14,7 +14,7 @@
 Soy **Desarrollador de Software**. Construyo software empresarial para Ecuador a partir de la norma oficial: facturación electrónica del SRI, nómina con IESS y Código del Trabajo, contabilidad NIIF para PYMES con el catálogo de la Supercias y protección de datos con la LOPDP.
 
 - **Experiencia:** prácticas preprofesionales en **RENAFIPSE** (Red Nacional de Finanzas Populares y Solidarias del Ecuador), diciembre de 2025 a febrero de 2026: bases de datos y desarrollo en Java con NetBeans.
-- **Busco:** mi primer empleo como desarrollador backend o full-stack (Java y Spring Boot, C# y .NET, Python). Presencial en Cuenca, híbrido o remoto.
+- **Busco:** mi primer empleo como desarrollador backend o full-stack, o en IA y machine learning y en DevSecOps (Java y Spring Boot, C# y .NET, Python). Remoto desde cualquier país, o presencial e híbrido en Cuenca. También freelance y medio tiempo.
 - **Cómo trabajo:** investigo en fuentes oficiales, derivo el modelo de datos de esa investigación y entrego con pruebas automatizadas, CI con escaneo de secretos, Docker y despliegue gratuito.
 
 ## Proyectos destacados (2026)
@@ -92,6 +92,36 @@ Soy **Desarrollador de Software**. Construyo software empresarial para Ecuador a
   </tr>
 </table>
 
+### Más proyectos de 2026, por área
+
+**IA, datos y búsqueda**
+
+| Proyecto | Qué hace | Stack |
+|---|---|---|
+| [cpc-mini](https://github.com/DiegoFranciscoG/cpc-mini) | Clasificador propio de compras públicas: de una descripción libre al código CPC, entrenado con datos abiertos del SERCOP y ejecutable en CPU | Python |
+| [lupa](https://github.com/DiegoFranciscoG/lupa) | Observatorio de la contratación pública: 2,25 millones de procesos del SERCOP con precio comparado, señales y SQL en el navegador | Rust · DuckDB · TypeScript |
+| [lexec](https://github.com/DiegoFranciscoG/lexec) | Buscador de jurisprudencia de la Corte Constitucional: búsqueda híbrida por párrafo, red de precedentes y citas verificables, con anonimización | Elixir · Phoenix LiveView · Meilisearch · Bumblebee |
+| [skillscope](https://github.com/DiegoFranciscoG/skillscope) · [demo](https://diegofranciscog.github.io/skillscope/) | Descubre y puntúa de 0 a 100 skills y plugins para agentes de código publicados en GitHub, con riesgos y evidencia | Python |
+
+**Seguridad y DevSecOps**
+
+| Proyecto | Qué hace | Stack |
+|---|---|---|
+| [hardening-lab](https://github.com/DiegoFranciscoG/hardening-lab) · [informe](https://diegofranciscog.github.io/hardening-lab/) | Laboratorio reproducible de endurecimiento: Lynis, OpenSCAP (CIS), docker-bench y Trivy antes y después, Ansible y detección de deriva | Python · Ansible · Docker |
+| [lente](https://github.com/DiegoFranciscoG/lente) | Ingeniería inversa de formatos y binarios en Linux: describes un formato en Lua y lo lee campo a campo, solo lectura | Zig · Lua · Capstone · SQLite |
+
+**Full-stack y producto**
+
+| Proyecto | Qué hace | Stack |
+|---|---|---|
+| [norte](https://github.com/DiegoFranciscoG/norte) · [demo](https://diegofranciscog.github.io/norte/) | Empleos de tecnología cerca de ti o remotos, con tu encaje explicado y lo que te falta; se actualiza solo con GitHub Actions | Angular 22 · Spring Boot 4 · TypeScript |
+| [abaco](https://github.com/DiegoFranciscoG/abaco) · [demo](https://diegofranciscog.github.io/abaco/) | PWA gratuita para estudiar las carreras económicas y administrativas: 61 materias con fuentes oficiales, ejercicios y modo sin conexión | TypeScript |
+| [helpdesk-net](https://github.com/DiegoFranciscoG/helpdesk-net) | Mesa de ayuda con SLA sobre el calendario laboral de Ecuador, tiempo real y sugerencias de IA con revisión humana | C# · .NET 10 · Blazor · SignalR |
+| [unisfera](https://github.com/DiegoFranciscoG/unisfera) | ERP universitario: matrícula, notas, pagos y becas con cada regla aplicada en base de datos, dominio e interfaz | Spring Boot 4 · Angular 22 · PostgreSQL 18 |
+| [hilvana](https://github.com/DiegoFranciscoG/hilvana) | Base local para atender clientes por WhatsApp, Instagram, Messenger y Shopify: conectores oficiales, claves en Vault y app Flutter | TypeScript · Deno · Flutter |
+| [estrella](https://github.com/DiegoFranciscoG/estrella) · [demo](https://estrella-panel.netlify.app) | 12 programas web gratuitos de dibujo, CAD, BIM, 3D y análisis solar para estudiantes de arquitectura | TypeScript |
+| [turno-de-noche-nodo](https://github.com/DiegoFranciscoG/turno-de-noche-nodo) | Videojuego 3D educativo para aprender a operar un centro de datos: nueve turnos con tareas reales de energía, redes y respaldos | TypeScript · Three.js |
+
 ### Otros proyectos
 
 | Proyecto | Qué es | Stack |
@@ -112,6 +142,7 @@ Soy **Desarrollador de Software**. Construyo software empresarial para Ecuador a
 | Datos e IA | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square) ![MongoDB](https://img.shields.io/badge/MongoDB-47a248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479a1?style=flat-square&logo=mysql&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-ee4c2c?style=flat-square&logo=pytorch&logoColor=white) ![ONNX](https://img.shields.io/badge/ONNX%20Runtime-005ced?style=flat-square&logo=onnx&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-f2c811?style=flat-square&logoColor=black) |
 | Calidad y DevOps | ![JUnit 5](https://img.shields.io/badge/JUnit%205-25a162?style=flat-square&logo=junit5&logoColor=white) ![Testcontainers](https://img.shields.io/badge/Testcontainers-291a3f?style=flat-square) ![pytest](https://img.shields.io/badge/pytest-0a9edc?style=flat-square&logo=pytest&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ed?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088ff?style=flat-square&logo=githubactions&logoColor=white) |
 | Seguridad y nube | ![OWASP](https://img.shields.io/badge/OWASP%20Top%2010-000000?style=flat-square&logo=owasp&logoColor=white) ![gitleaks](https://img.shields.io/badge/gitleaks-cc3333?style=flat-square) ![AWS](https://img.shields.io/badge/AWS-232f3e?style=flat-square) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285f4?style=flat-square&logo=googlecloud&logoColor=white) |
+| Otros lenguajes en proyectos | ![Rust](https://img.shields.io/badge/Rust-dea584?style=flat-square&logo=rust&logoColor=black) ![Elixir](https://img.shields.io/badge/Elixir-6e4a7e?style=flat-square&logo=elixir&logoColor=white) ![Zig](https://img.shields.io/badge/Zig-ec915c?style=flat-square&logo=zig&logoColor=black) ![Deno](https://img.shields.io/badge/Deno-000000?style=flat-square&logo=deno&logoColor=white) |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">

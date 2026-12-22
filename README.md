@@ -13,8 +13,8 @@
 
 Soy **Desarrollador de Software**. Construyo software empresarial para Ecuador a partir de la norma oficial: facturación electrónica del SRI, nómina con IESS y Código del Trabajo, contabilidad NIIF para PYMES con el catálogo de la Supercias y protección de datos con la LOPDP.
 
-- **Experiencia:** prácticas preprofesionales en **RENAFIPSE** (Red Nacional de Finanzas Populares y Solidarias del Ecuador), diciembre de 2025 a febrero de 2026: bases de datos y desarrollo en Java con NetBeans.
-- **Busco:** mi primer empleo como desarrollador backend o full-stack, o en IA y machine learning y en DevSecOps (Java y Spring Boot, C# y .NET, Python). Remoto desde cualquier país, o presencial e híbrido en Cuenca. También freelance y medio tiempo.
+- **Experiencia:** desde junio de 2026, desarrollador en **[Aldaba Software](https://aldaba-software.netlify.app/)**, el equipo que creamos en Cuenca: páginas web, bots de WhatsApp, sistemas a medida y facturación electrónica del SRI. Antes, prácticas preprofesionales en **RENAFIPSE** (Red Nacional de Finanzas Populares y Solidarias del Ecuador), diciembre de 2025 a febrero de 2026: bases de datos y desarrollo en Java con NetBeans.
+- **Busco:** trabajo como desarrollador backend o full-stack, o en IA y machine learning, automatización, IoT y DevSecOps (Java y Spring Boot, C# y .NET, Python). Remoto desde cualquier país, o presencial e híbrido en Cuenca. También freelance y medio tiempo.
 - **Cómo trabajo:** investigo en fuentes oficiales, derivo el modelo de datos de esa investigación y entrego con pruebas automatizadas, CI con escaneo de secretos, Docker y despliegue gratuito.
 
 ## Proyectos destacados (2026)
@@ -98,6 +98,7 @@ Soy **Desarrollador de Software**. Construyo software empresarial para Ecuador a
 
 | Proyecto | Qué hace | Stack |
 |---|---|---|
+| [memoria](https://github.com/DiegoFranciscoG/memoria) | Memoria local para agentes de IA: recuerda entre conversaciones, tapa secretos y datos personales antes de guardarlos y se conecta por MCP | Python · SQLite · MCP |
 | [cpc-mini](https://github.com/DiegoFranciscoG/cpc-mini) | Clasificador propio de compras públicas: de una descripción libre al código CPC, entrenado con datos abiertos del SERCOP y ejecutable en CPU | Python |
 | [lupa](https://github.com/DiegoFranciscoG/lupa) | Observatorio de la contratación pública: 2,25 millones de procesos del SERCOP con precio comparado, señales y SQL en el navegador | Rust · DuckDB · TypeScript |
 | [lexec](https://github.com/DiegoFranciscoG/lexec) | Buscador de jurisprudencia de la Corte Constitucional: búsqueda híbrida por párrafo, red de precedentes y citas verificables, con anonimización | Elixir · Phoenix LiveView · Meilisearch · Bumblebee |
@@ -114,6 +115,7 @@ Soy **Desarrollador de Software**. Construyo software empresarial para Ecuador a
 
 | Proyecto | Qué hace | Stack |
 |---|---|---|
+| [gchat](https://github.com/DiegoFranciscoG/gchat) · [demo](https://gchat.diegofranciscog.workers.dev) | Convierte la hoja de cálculo de una pyme en un catálogo que los asistentes de IA pueden consultar, con vitrina web y pedido por WhatsApp | TypeScript · Cloudflare Workers · D1 |
 | [norte](https://github.com/DiegoFranciscoG/norte) · [demo](https://diegofranciscog.github.io/norte/) | Empleos de tecnología cerca de ti o remotos, con tu encaje explicado y lo que te falta; se actualiza solo con GitHub Actions | Angular 22 · Spring Boot 4 · TypeScript |
 | [abaco](https://github.com/DiegoFranciscoG/abaco) · [demo](https://diegofranciscog.github.io/abaco/) | PWA gratuita para estudiar las carreras económicas y administrativas: 61 materias con fuentes oficiales, ejercicios y modo sin conexión | TypeScript |
 | [helpdesk-net](https://github.com/DiegoFranciscoG/helpdesk-net) | Mesa de ayuda con SLA sobre el calendario laboral de Ecuador, tiempo real y sugerencias de IA con revisión humana | C# · .NET 10 · Blazor · SignalR |
@@ -151,30 +153,36 @@ Soy **Desarrollador de Software**. Construyo software empresarial para Ecuador a
 
 ## Formación y certificaciones
 
-**Tecnólogo Superior en Desarrollo de Software** · Instituto Superior Tecnológico del Azuay, Cuenca · 2026
+**Tecnólogo Superior en Desarrollo de Software** · Instituto Superior Tecnológico del Azuay, Cuenca · 2026  
+**Ingeniería, en homologación** · Universidad Católica de Cuenca · en curso
 
-Certificaciones con enlace de verificación:
+Certificados con enlace del emisor:
 
-- **Nube:** [AWS Technical Essentials](https://skillbuilder.aws/learn/K8C2FNZM6X/aws-technical-essentials-espaol-latam/2D4C2B2516) · [Getting Started with Google Kubernetes Engine](https://www.cloudskillsboost.google/public_profiles/04c17f59-c775-4c12-b411-5f681170dfa7/badges/8335301) · [Essential Google Cloud Infrastructure: Core Services](https://www.cloudskillsboost.google/public_profiles/04c17f59-c775-4c12-b411-5f681170dfa7/badges/8289377)
-- **Programación:** [Scientific Computing with Python](https://freecodecamp.org/certification/woasous/scientific-computing-with-python-v7) · [JavaScript Algorithms and Data Structures](https://freecodecamp.org/certification/woasous/javascript-algorithms-and-data-structures-v8) · [Responsive Web Design](https://freecodecamp.org/espanol/certification/woasous/responsive-web-design)
-- **Datos:** [Data Visualization with Power BI](https://www.mygreatlearning.com/certificate/HUUEZLFP) · [Introduction to Data Analytics](https://simpli-web.app.link/e/f92o5YNRQIb)
+- **Programación:** [Python Essentials 1](https://www.credly.com/badges/707e941b-df50-477e-8e17-4ab937f76b21) · [Scientific Computing with Python](https://freecodecamp.org/certification/woasous/scientific-computing-with-python-v7) · [JavaScript Algorithms and Data Structures](https://freecodecamp.org/certification/woasous/javascript-algorithms-and-data-structures-v8) · [Aprende SQL](https://certificados.midudev.com/b500678e-f12c-4baa-b7f7-1880198e8a92.pdf)
+- **IA y datos:** [Introduction to AI and Machine Learning on Google Cloud](https://www.skills.google/public_profiles/04c17f59-c775-4c12-b411-5f681170dfa7/badges/12655940) · [Introduction to Generative AI](https://www.cloudskillsboost.google/public_profiles/04c17f59-c775-4c12-b411-5f681170dfa7/badges/5986729) · [Ciencia y Análisis de Datos](https://api.life-global.org/learning/api/certificates/0bff202b-7c11-47b2-968e-bddf03a8e724) · [Data Visualization with Power BI](https://www.mygreatlearning.com/certificate/HUUEZLFP)
+- **Nube:** [Google Cloud Fundamentals: Core Infrastructure](https://www.skills.google/public_profiles/04c17f59-c775-4c12-b411-5f681170dfa7/badges/8126586) · [Getting Started with Google Kubernetes Engine](https://www.cloudskillsboost.google/public_profiles/04c17f59-c775-4c12-b411-5f681170dfa7/badges/8335301) · [Essential Google Cloud Infrastructure: Core Services](https://www.cloudskillsboost.google/public_profiles/04c17f59-c775-4c12-b411-5f681170dfa7/badges/8289377)
+- **Ciberseguridad:** [Introduction to Cybersecurity](https://www.credly.com/badges/8164aae8-5265-46de-98b3-9a6ef0eb8749)
 
 <details>
-<summary>Ver todas las certificaciones</summary>
+<summary>Ver todos los certificados</summary>
 
 **Nube e infraestructura**
-- [AWS Technical Essentials (Español LATAM)](https://skillbuilder.aws/learn/K8C2FNZM6X/aws-technical-essentials-espaol-latam/2D4C2B2516) · AWS Training & Certification · 2026
-- [Set oficial de práctica AWS Certified Cloud Practitioner (CLF-C02)](https://skillbuilder.aws/learn/E4W52ZKK6P/official-practice-question-set-aws-certified-cloud-practitioner-clfc02--espaol-latam/X5TCJA7KQV) · AWS Training & Certification · 2026
+- AWS Technical Essentials (Español LATAM) · AWS Training & Certification · 2026
+- [Google Cloud Fundamentals: Core Infrastructure](https://www.skills.google/public_profiles/04c17f59-c775-4c12-b411-5f681170dfa7/badges/8126586) · Google Cloud · 2024
 - [Essential Google Cloud Infrastructure: Core Services](https://www.cloudskillsboost.google/public_profiles/04c17f59-c775-4c12-b411-5f681170dfa7/badges/8289377) · Google Cloud · 2024
+- [Essential Google Cloud Infrastructure: Foundation](https://www.skills.google/public_profiles/04c17f59-c775-4c12-b411-5f681170dfa7/badges/8190482) · Google Cloud · 2024
+- [Elastic Google Cloud Infrastructure: Scaling and Automation](https://www.skills.google/public_profiles/04c17f59-c775-4c12-b411-5f681170dfa7/badges/8323829) · Google Cloud · 2024
 - [Getting Started with Google Kubernetes Engine](https://www.cloudskillsboost.google/public_profiles/04c17f59-c775-4c12-b411-5f681170dfa7/badges/8335301) · Google Cloud · 2024
+- [Preparing for Your Associate Cloud Engineer Journey](https://www.skills.google/public_profiles/04c17f59-c775-4c12-b411-5f681170dfa7/badges/8334221) · Google Cloud · 2024
 - [Perform Foundational Infrastructure Tasks in Google Cloud](https://www.cloudskillsboost.google/public_profiles/04c17f59-c775-4c12-b411-5f681170dfa7/badges/6942617) · Google Cloud · 2024
 - [Google Cloud Computing Foundations: Networking](https://www.cloudskillsboost.google/public_profiles/04c17f59-c775-4c12-b411-5f681170dfa7/badges/6729527) · Google Cloud · 2023
 - [Google Cloud Computing Foundations: Infrastructure in Google Cloud](https://www.cloudskillsboost.google/public_profiles/04c17f59-c775-4c12-b411-5f681170dfa7/badges/6684924) · Google Cloud · 2023
 - [Google Cloud Computing Foundations: Cloud Computing Fundamentals](https://www.cloudskillsboost.google/public_profiles/04c17f59-c775-4c12-b411-5f681170dfa7/badges/6604631) · Google Cloud · 2023
 - [Cloud Computing](https://skillshop.exceedlms.com/student/award/8p8NWQ8m8qcptrZ25odujvMg) · Google · 2023
-- [Introduction to Generative AI](https://www.cloudskillsboost.google/public_profiles/04c17f59-c775-4c12-b411-5f681170dfa7/badges/5986729) · Google Cloud · 2023
 
 **Desarrollo de software y web**
+- [Python Essentials 1](https://www.credly.com/badges/707e941b-df50-477e-8e17-4ab937f76b21) · Cisco · 2026
+- [Aprende SQL desde cero](https://certificados.midudev.com/b500678e-f12c-4baa-b7f7-1880198e8a92.pdf) · midudev · 2026
 - [Java Fundamentals Course For Beginners](https://www.udemy.com/certificate/UC-1baf6d53-8698-4557-a049-8031f9486556/) · Udemy · 2024
 - [Bootstrap & React Bootcamp with Hands-On Projects](https://www.udemy.com/certificate/UC-585a9d40-28fa-4064-8f83-2118b43853c7/) · Udemy · 2024
 - [Python Demonstrations For Practice Course](https://www.udemy.com/certificate/UC-7e472bf9-60f3-41e5-8f57-18fa44e1b52e/) · Udemy · 2024
@@ -185,23 +193,33 @@ Certificaciones con enlace de verificación:
 - [Front End Development: HTML](https://www.mygreatlearning.com/certificate/KLXXUIGU) · Great Learning · 2024
 - [Front End Development: CSS](https://www.mygreatlearning.com/certificate/NDSXKLTT) · Great Learning · 2024
 - [Bases de Git y GitHub](https://cursos.desafiolatam.com/certificates/geovpuzfqx) · Desafío Latam · 2024
-- [Logro en Microsoft Learn](https://learn.microsoft.com/en-us/users/diegofranciscograndazhingre-5198/achievements/45qn8ack) · Microsoft · 2024
 - [Introducción a las habilidades profesionales en el desarrollo de software](https://www.linkedin.com/learning/certificates/e58869164078c2d4f3cabd480691aea55c9543666259ea76615db55fa90714c5) · LinkedIn Learning · 2023
 - [Fundamentos esenciales de la programación](https://www.linkedin.com/learning/certificates/039a47f82ef9805ee181b724df77d5c75bac6db0f7eb7ce37f9aebbde2a0fa61) · LinkedIn Learning · 2023
 - [Fundamentos de la programación: más allá de lo básico](https://www.linkedin.com/learning/certificates/0aeb58980b70329f4c414e1ad70267848bb92fe917e0becb7d8f613c297dfb21) · LinkedIn Learning · 2023
 - Curso de Introducción al Desarrollo Web: HTML y CSS · Google · 2022
 
-**Datos y BI**
+**IA, datos y BI**
+- [Introduction to AI and Machine Learning on Google Cloud](https://www.skills.google/public_profiles/04c17f59-c775-4c12-b411-5f681170dfa7/badges/12655940) · Google Cloud · 2024
+- [Google Cloud Computing Foundations: Data, ML, and AI in Google Cloud](https://www.skills.google/public_profiles/04c17f59-c775-4c12-b411-5f681170dfa7/badges/8335259) · Google Cloud · 2024
+- [Introduction to Generative AI](https://www.cloudskillsboost.google/public_profiles/04c17f59-c775-4c12-b411-5f681170dfa7/badges/5986729) · Google Cloud · 2023
+- [Ciencia y Análisis de Datos](https://api.life-global.org/learning/api/certificates/0bff202b-7c11-47b2-968e-bddf03a8e724) · HP LIFE · 2026
 - [Scientific Computing with Python](https://freecodecamp.org/certification/woasous/scientific-computing-with-python-v7) · freeCodeCamp · 2025
 - [Data Visualization with Power BI](https://www.mygreatlearning.com/certificate/HUUEZLFP) · Great Learning · 2024
+- [Get data with Power BI Desktop](https://learn.microsoft.com/en-us/users/diegofranciscograndazhingre-5198/achievements/45qn8ack) · Microsoft Learn · 2024
 - [Use Excel Spreadsheets with Python](https://www.udemy.com/certificate/UC-ca0cacd7-6974-421f-9b88-ebfe99aa06a1/) · Udemy · 2024
 - [Introduction to Data Analytics](https://simpli-web.app.link/e/f92o5YNRQIb) · Simplilearn · 2024
+- Taller Mujer y el poder de los datos en los negocios (WiDS Cuenca) · EDEC EP · 2026
 
-**Complementarias**
+**Ciberseguridad e IoT**
+- [Introduction to Cybersecurity](https://www.credly.com/badges/8164aae8-5265-46de-98b3-9a6ef0eb8749) · Cisco · 2026
 - [Ciberseguridad en la era digital: protección de datos y desafíos emergentes](https://cursos.desafiolatam.com/certificates/7ddvxsb4d5) · Desafío Latam · 2024
-- [English for Developers & IT Professionals](https://cursos.desafiolatam.com/certificates/boad1qvy6b) · Desafío Latam · 2024
 - Introducción a IoT · Cisco · 2023
-- Advanced Microsoft Word · Udemy · 2025
+
+**Complementarios**
+- [English for Developers & IT Professionals](https://cursos.desafiolatam.com/certificates/boad1qvy6b) · Desafío Latam · 2024
+- [La planificación estratégica en la era de la IA](https://api.life-global.org/learning/api/certificates/1b332521-86be-479e-aa52-31bfca2c2219) · HP LIFE · 2026
+- [Excel para principiantes enfocado a los negocios](https://www.udemy.com/certificate/UC-38026699-50e8-4cb1-91b8-f17bf8254a52/) · Udemy · 2024
+- [Advanced Microsoft Word With Job Success](https://www.udemy.com/certificate/UC-58c6a306-3544-4f0e-8788-8692bcfcaa80/) · Udemy · 2025
 - Fundamentos de Marketing Digital · Google · 2022
 
 Lista completa en [LinkedIn](https://www.linkedin.com/in/diego-francisco-g-61b793254/details/certifications/).
@@ -210,4 +228,4 @@ Lista completa en [LinkedIn](https://www.linkedin.com/in/diego-francisco-g-61b79
 
 ## Contacto
 
-[LinkedIn](https://www.linkedin.com/in/diego-francisco-g-61b793254/) · [Portafolio](https://diegofranciscog.github.io/) · Cuenca, Ecuador · Español nativo, inglés técnico
+[LinkedIn](https://www.linkedin.com/in/diego-francisco-g-61b793254/) · [Portafolio](https://diegofranciscog.github.io/) · [Instagram](https://www.instagram.com/diego.granda.z/) · [Aldaba Software](https://aldaba-software.netlify.app/) · Cuenca, Ecuador · Español nativo, inglés técnico
